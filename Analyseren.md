@@ -8,7 +8,7 @@ E-mailadres: [marvin@q42.nl](mailto:marvin@q42.nl)
 Aanvraag: 8 januari 2024 
 Oplevering: 25 januari 2024 
 
-**Achtergrondinformatie** 
+<u>**Achtergrondinformatie**</u>
 
 Q42, dat bestaat sinds 2000, en maar liefst 90+ engineers heeft, bouwt toffe digitale producten die het leven van mensen slimmer, beter en leuker maken. Denk aan apps zoals die van HEMA, websites zoals van het rijksmuseum, connected devices en meer.  
 
@@ -23,7 +23,7 @@ Ook heeft Q42 een aantal mooie prijzen gewonnen, onder andere:
 * 4 Lovie Awards voor vangoghmuseum.nl 
 
 
-**Opdrachtomschrijving**
+<u>**Opdrachtomschrijving**</u>
 
 De bedoeling van deze opdracht is dat wij een leuke en functionele mensen pagina gaan maken voor Q42 waar alle collega's met trots aan de buitenwereld getoond worden. 
 
@@ -35,7 +35,7 @@ Alles wat wij nodig hebben is te vinden in de repo en de opdrachtomschrijving.
 
 Wat is de opdracht?  
 
-**De opdracht:**
+<u>**De opdracht:**</u>
 
 QSite - mensen Pagina. Omdat ze trots zijn op hun werknemers. 
 
@@ -65,14 +65,14 @@ Q42 wil [een oplossing]  om [het probleem] te voorkomen.
 
  
 
-**Aanleiding**
+<u>**Aanleiding**</u>
 
 Waarom doen we dit? 
 
 Dit is een unieke kans om je skills en creativiteit te ontdekken, en voor q42 een leuke kans om te bekijken of er een leuk idee bij zit die wij kunnen bedenken en/of creëren dat voor q42 ook weer ideeën geeft voor hun eigen website. Ook leren we onszelf te ontwikkelen door het niet veilig te doen door vooral (nieuwe) dingen proberen en creatief zijn, fouten maken om beter te worden. 
  
 
-**Doelstelling**
+<u>**Doelstelling**</u>
 
 Q42 bouwt digitale producten die het leven van mensen slimmer, beter en leuker maken. 
 
@@ -92,7 +92,7 @@ Q42 willen graag groener worden, groeien en nog toegankelijker worden voor ieder
 
  
 
-**Oplevering**
+<u>**Oplevering**</u>
 
 Wat gaan wij opleveren? Denk aan huisstijl, tone, voice, etc. 
 
@@ -102,7 +102,7 @@ Wat gaan wij opleveren? Denk aan huisstijl, tone, voice, etc.
 
  
 
-**Randvoorwaarden**
+<u>**Randvoorwaarden**</u>
 
 Wat is niét de bedoeling? 
 
@@ -128,7 +128,7 @@ Wat is noodzakelijk om te kunnen starten met de opdracht?
 Voor deze opdracht hebben we op github een repository doorgestuurd gekregen waar alle benodigdheden zoals tekst, foto's en eisen in staan. 
  
 
-**Gebruikers**
+<u>**Gebruikers**</u>
 
 Bij Q42 bouwen ze voor iedereen. Of je nu een grote organisatie bent, een kleine start-up, of iets daartussenin. Of je nou een website, app of iets totaal anders wil, ze vinden het tof om met je te overleggen over hoe ze jouw idee tot leven kunnen brengen. 
 
@@ -154,7 +154,7 @@ Dat degene die de website gebruikt, dat die hety prettig vind om de website te g
 
 Waarop baseren zij hun keuzen? 
 
-**Relatie**
+<u>**Relatie**</u>
 
 Is het onderdeel van een groter system of website? Is er een koppeling naar een ander system? Is het onderdeel van een grote campagne? 
 
