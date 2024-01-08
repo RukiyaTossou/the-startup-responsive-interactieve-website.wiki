@@ -11,6 +11,10 @@ Aanvraag: 8 januari 2024
 
 Oplevering: 25 januari 2024 
 
+**Mindmap**
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/cbabb168-8177-4633-863e-f7046d0403d7)
+
+
 <u>**Achtergrondinformatie**</u>
 
 Q42, dat bestaat sinds 2000, en maar liefst 90+ engineers heeft, bouwt toffe digitale producten die het leven van mensen slimmer, beter en leuker maken. Denk aan apps zoals die van HEMA, websites zoals van het rijksmuseum, connected devices en meer.  
