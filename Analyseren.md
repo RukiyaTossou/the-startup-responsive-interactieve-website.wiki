@@ -38,9 +38,6 @@ Via een volledig responsive grid moeten we alle Q’ers tonen van twee kanten: e
 
 Alles wat wij nodig hebben is te vinden in de repo en de opdrachtomschrijving. 
 
- 
-
-Wat is de opdracht?  
 
 <u>**De opdracht:**</u>
 
@@ -66,7 +63,7 @@ Zelf ontwerpen
 
  
 
-Uitdaging? 
+_Uitdaging? _
 
 Q42 wil [een oplossing]  om [het probleem] te voorkomen. 
 
@@ -87,7 +84,7 @@ Het doel bij Q42 is om de wereld een beetje beter te maken met technologie. Ze w
 
  
 
-Wat is jullie doel? 
+_Wat is jullie doel? _
 
 Het doel van het bedrijf is om een positieve indruk achter te laten op de planeet, om innovatief te zijn,  nieuwe technologieën  te gebruiken en mooie producten maken die de klanten ook blij maken. Het bedrijf is een “happy place for nerds”. 
 
@@ -147,13 +144,10 @@ Voor wie is de website bedoeld? Wie is jullie doelgroep?
 
 Alle doelgroepen 
 
- 
 
- 
+_Wat wil je doelgroep meestal bereiken? _
 
-Wat wil je doelgroep meestal bereiken? 
-
-Dat degene die de website gebruikt, dat die hety prettig vind om de website te gebruiken 
+Dat degene die de website gebruikt, dat die het prettig vind om de website te gebruiken 
 
  
 
@@ -163,13 +157,12 @@ Waarop baseren zij hun keuzen?
 
 <u>**Relatie**</u>
 
-Is het onderdeel van een groter system of website? Is er een koppeling naar een ander system? Is het onderdeel van een grote campagne? 
-
-Dit is een onderdeel an de q42 website 
+_Is het onderdeel van een groter system of website? Is er een koppeling naar een ander system? Is het onderdeel van een grote campagne? 
+Dit is een onderdeel aan de q42 website 
 
  
 
-Werken jullie samen met een ander bedrijf? 
+_Werken jullie samen met een ander bedrijf?_ 
 
 Hema, Rijksmuseum etc. 
 
