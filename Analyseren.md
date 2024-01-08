@@ -3,9 +3,12 @@
 <u>**Contactgegevens**</u>
 
 Bedrijfsnaam: Q42 
-Naam opdrachtgever: Marvin Sernee 
+Naam opdrachtgever: Marvin Sernee
+ 
 E-mailadres: [marvin@q42.nl](mailto:marvin@q42.nl) 
+
 Aanvraag: 8 januari 2024 
+
 Oplevering: 25 januari 2024 
 
 <u>**Achtergrondinformatie**</u>
@@ -206,7 +209,6 @@ Wij leveren op 25 januari individueel de opdracht op.
 **Randvoorwaarden**
 
 We zijn eigenlijk heel vrij in deze opdracht. Doe niet voorzichtig, probeer alles en dont play safe! Degene die de website of app gebruikt moet het prettig vinden om het te gebruiken. 
-
 In deze opdracht kunnen wij onze creatieve kant laten zien met weinig beperkingen. 
 
 Voor deze opdracht komt HTML, CSS en Javascript aan bod. 
@@ -218,7 +220,6 @@ Voor deze opdracht komt HTML, CSS en Javascript aan bod.
 Bij Q42 bouwen ze voor iedereen. De klanten van Q42 willen vaak iets bereiken dat voor positieve impact zorgt op hun bedrijf of gebruikers.  
 
  
-
 **Relatie met andere projecten**
 
 De opdracht is een onderdeel van de Q42 website. 
