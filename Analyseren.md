@@ -1,14 +1,14 @@
 # Briefing
 ​ 
-**n**
-*Contactgegevens *
+**Contactgegevens**
+
 Bedrijfsnaam: Q42 
 Naam opdrachtgever: Marvin Sernee 
 E-mailadres: [marvin@q42.nl](mailto:marvin@q42.nl) 
 Aanvraag: 8 januari 2024 
 Oplevering: 25 januari 2024 
 
-**Achtergrondinformatie ** 
+**Achtergrondinformatie** 
 
 Q42, dat bestaat sinds 2000, en maar liefst 90+ engineers heeft, bouwt toffe digitale producten die het leven van mensen slimmer, beter en leuker maken. Denk aan apps zoals die van HEMA, websites zoals van het rijksmuseum, connected devices en meer.  
 
@@ -23,7 +23,7 @@ Ook heeft Q42 een aantal mooie prijzen gewonnen, onder andere:
 * 4 Lovie Awards voor vangoghmuseum.nl 
 
 
-Opdrachtomschrijving 
+**Opdrachtomschrijving**
 
 De bedoeling van deze opdracht is dat wij een leuke en functionele mensen pagina gaan maken voor Q42 waar alle collega's met trots aan de buitenwereld getoond worden. 
 
@@ -35,7 +35,7 @@ Alles wat wij nodig hebben is te vinden in de repo en de opdrachtomschrijving.
 
 Wat is de opdracht?  
 
-**De opdracht: **
+**De opdracht:**
 
 QSite - mensen Pagina. Omdat ze trots zijn op hun werknemers. 
 
@@ -65,14 +65,14 @@ Q42 wil [een oplossing]  om [het probleem] te voorkomen.
 
  
 
-**Aanleiding **
+**Aanleiding**
 
 Waarom doen we dit? 
 
 Dit is een unieke kans om je skills en creativiteit te ontdekken, en voor q42 een leuke kans om te bekijken of er een leuk idee bij zit die wij kunnen bedenken en/of creëren dat voor q42 ook weer ideeën geeft voor hun eigen website. Ook leren we onszelf te ontwikkelen door het niet veilig te doen door vooral (nieuwe) dingen proberen en creatief zijn, fouten maken om beter te worden. 
  
 
-**Doelstelling **
+**Doelstelling**
 
 Q42 bouwt digitale producten die het leven van mensen slimmer, beter en leuker maken. 
 
@@ -92,7 +92,7 @@ Q42 willen graag groener worden, groeien en nog toegankelijker worden voor ieder
 
  
 
-**Oplevering **
+**Oplevering**
 
 Wat gaan wij opleveren? Denk aan huisstijl, tone, voice, etc. 
 
@@ -102,7 +102,7 @@ Wat gaan wij opleveren? Denk aan huisstijl, tone, voice, etc.
 
  
 
-**Randvoorwaarden **
+**Randvoorwaarden**
 
 Wat is niét de bedoeling? 
 
@@ -128,7 +128,7 @@ Wat is noodzakelijk om te kunnen starten met de opdracht?
 Voor deze opdracht hebben we op github een repository doorgestuurd gekregen waar alle benodigdheden zoals tekst, foto's en eisen in staan. 
  
 
-**Gebruikers **
+**Gebruikers**
 
 Bij Q42 bouwen ze voor iedereen. Of je nu een grote organisatie bent, een kleine start-up, of iets daartussenin. Of je nou een website, app of iets totaal anders wil, ze vinden het tof om met je te overleggen over hoe ze jouw idee tot leven kunnen brengen. 
 
@@ -154,7 +154,7 @@ Dat degene die de website gebruikt, dat die hety prettig vind om de website te g
 
 Waarop baseren zij hun keuzen? 
 
-**Relatie **
+**Relatie**
 
 Is het onderdeel van een groter system of website? Is er een koppeling naar een ander system? Is het onderdeel van een grote campagne? 
 
@@ -169,11 +169,7 @@ Hema, Rijksmuseum etc.
 Willen graag ook in andere branches werken. 
 
 
- # Debriefing
-
-Debriefing 
-
- 
+# Debriefing
 
 Beste Marvin Sernee, 
 
@@ -187,7 +183,7 @@ Q42 bestaat sinds 2000 met maar liefst 90+ engineers. Ze bouwen toffe digitale p
 
  
 
-**Opdrachtomschrijving **
+**Opdrachtomschrijving**
 
 Het bouwen van een pagina voor de Q42 website met als doel alle collega’s trots te presenteren aan de buitenwereld. De pagina moet een volledig responsive grid bevatten dat twee kanten van de collega’s laten zien: een serieuze en een speelse kant. Bezoekers moeten de mogelijkheid hebben om te filteren op specifieke groepen. 
 
@@ -195,19 +191,19 @@ Alles wat wij nodig hebben is te vinden in de [GitHub Repository](https://github
 
  
 
-**Doelstelling  **
+**Doelstelling**
 
 Het doel van Q42 is om een positieve indruk achter te laten op de planeet, om innovatief te zijn, nieuwe technologieën te gebruiken en mooie producten te maken die de klanten ook blij maken. Het bedrijf is een “happy place for nerds”. 
 
  
 
-**Oplevering ** 
+**Oplevering** 
 
 Wij leveren op 25 januari individueel de opdracht op. 
 
  
 
-**Randvoorwaarden **
+**Randvoorwaarden**
 
 We zijn eigenlijk heel vrij in deze opdracht. Doe niet voorzichtig, probeer alles en dont play safe! Degene die de website of app gebruikt moet het prettig vinden om het te gebruiken. 
 
@@ -217,13 +213,13 @@ Voor deze opdracht komt HTML, CSS en Javascript aan bod.
 
  
 
-**Gebruikers van het eindresultaat **
+**Gebruikers van het eindresultaat**
 
 Bij Q42 bouwen ze voor iedereen. De klanten van Q42 willen vaak iets bereiken dat voor positieve impact zorgt op hun bedrijf of gebruikers.  
 
  
 
-**Relatie met andere projecten **
+**Relatie met andere projecten**
 
 De opdracht is een onderdeel van de Q42 website. 
 
