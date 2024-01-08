@@ -1,7 +1,7 @@
 # Briefing
 ​ 
 
-**Contactgegevens **
+*Contactgegevens *
 Bedrijfsnaam: Q42 
 Naam opdrachtgever: Marvin Sernee 
 E-mailadres: [marvin@q42.nl](mailto:marvin@q42.nl) 
