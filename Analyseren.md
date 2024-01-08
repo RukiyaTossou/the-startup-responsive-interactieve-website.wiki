@@ -1,6 +1,6 @@
 # Briefing
 ​ 
-**Contactgegevens**
+<u>**Contactgegevens**</u>
 
 Bedrijfsnaam: Q42 
 Naam opdrachtgever: Marvin Sernee 
