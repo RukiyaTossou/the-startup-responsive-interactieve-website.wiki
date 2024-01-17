@@ -11,6 +11,6 @@ Voor de planning wil ik eerst mobile first afmaken, van daaruit de tablet en des
 
 
 De stand up is goed gegaan, door deze stand up weet je van elkaar hoe ver je bent. Je hoort wat iedereen in de planning heeft en waar anderen moeite mee hebben. 
-Inez:  Is wel bezig met mobile first
+Inez, Is wel bezig met mobile first.
 Anne, is klaar met haar site responsive maken. Voor nu wilt ze vooral kleine bugs en issues oplossen. 
 
