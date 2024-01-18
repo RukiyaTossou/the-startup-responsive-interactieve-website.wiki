@@ -1,1 +1,10 @@
-.
+# Schetsen 
+## Responsive 
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/477dc989-f316-41f9-a00e-934367de7d6c)
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/2410e8b0-7918-4df2-b8cf-f83ed78aee94)
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/6c1d3d6f-21a9-48c7-abd0-a369643e769d)
+
+## breakdown schets
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/1011d8ba-9226-4848-93f3-0b01a4546142)
+
+# Wireflow
