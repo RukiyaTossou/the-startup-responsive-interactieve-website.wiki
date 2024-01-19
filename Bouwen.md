@@ -10,11 +10,11 @@ Ik ben begonnen met de basis code, alle informatie moet er in staan. Mijn eerste
 ## responsive 
 
 Om mijn site responsive te maken heb ik flex gebruikt met een `calc`. Ik heb opgezocht hoe ik mijn website responsive maak op een specifieke manier.  Ik heb de flex regel gebruikt en aangepast voor mijn website.  Ik heb voor elke media het aantal procent aangepast. 
-``
+```
 .ul-images-people li {
      flex: 0 0 calc(30% - 1rem);
      margin-bottom: 1rem;
      display: flex;
      flex-direction: column;
    }
-``
+```
