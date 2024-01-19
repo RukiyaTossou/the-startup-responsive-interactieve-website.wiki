@@ -1,1 +1,9 @@
 # issues 
+Tessa: 
+* 
+Ellenoor:
+
+
+Latoya: 
+
+* 
