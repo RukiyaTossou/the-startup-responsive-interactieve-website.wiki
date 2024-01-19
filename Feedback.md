@@ -1,22 +1,28 @@
 # issues 
 Tessa: 
 
-***
-
 https://github.com/Tindyy/opdracht-component-detail-pagina/issues/6#issue-2090282545
-
+* Tessa had niet veel html code dus ik heb de website zelf bekeken. De issue die ik heb gegeven gaat meer over hoe en wat ze kan aanpassen voor de gebruiker.  
 
 ***
 
 Ellenoor:
 
-***
+https://github.com/EBok1/the-startup-responsive-interactieve-website/issues/8#issue-2090157966
+Bij Ellenoor heb ik haar code in de W3C Validator gezet daaruit waren een paar errors. Ik heb er 1 gekozen en daarvan een issue gemaakt. 
 
 ***
 
 
 Latoya: 
 
-***
+* Ik heb de code van Latoya bekeken,  Ik heb geen issues gevonden die nog niet door andere zijn geschreven.
+* In haar code heeft ze wel gebruik gemaakt vaan `&`, ik had geen idee wat dat was.  Ik ben er achter gekomen dat het CSS nesting is. Zelf heb ik daar nog geen gebruik van gemaakt.  
 
 ***
+
+Inez:
+https://github.com/Einanas/the-startup-S6/issues/9#issue-2090340815
+Bij inez heb ik een issue geschreven over de benaming van haar alt's 
+***
+
