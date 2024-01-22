@@ -11,4 +11,5 @@ Ik heb mijn breakdown schets gemaakt op de schets van mijn tablet versie.
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/1011d8ba-9226-4848-93f3-0b01a4546142)
 
 # Wireflow
+Voor mijn mobile first wil ik een aantal interacties hebben. Ik heb een wireflow getekend voor de interactie van de filters. 
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/9ea78aa4-5fdf-4512-97a0-391551e2c98d)
