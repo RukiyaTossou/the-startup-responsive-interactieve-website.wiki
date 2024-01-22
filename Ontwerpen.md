@@ -7,6 +7,7 @@
 
 
 ## breakdown schets
+Ik heb mijn breakdown schets 
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/1011d8ba-9226-4848-93f3-0b01a4546142)
 
 # Wireflow
