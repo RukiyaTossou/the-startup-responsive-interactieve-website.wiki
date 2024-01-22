@@ -12,4 +12,6 @@ Ik heb mijn breakdown schets gemaakt op de schets van mijn tablet versie.
 
 # Wireflow
 Voor mijn mobile first wil ik een aantal interacties hebben. Ik heb een wireflow getekend voor de interactie van de filters. 
+Op scherm 1:  De gebruiker kan op de knop 'filter' klikken. 
+scherm 2: Doordat de gebruiker op de knop heeft gedrukt komen alle filters tevoorschijn.  
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/9ea78aa4-5fdf-4512-97a0-391551e2c98d)
