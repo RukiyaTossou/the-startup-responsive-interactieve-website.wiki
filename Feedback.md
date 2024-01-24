@@ -47,6 +47,7 @@ Deze issue gaat ook over de nav-bar. De issue gaat over het zelfde probleem, de 
 
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/6#issuecomment-1903647451
 * **Maak gebruik van CSS nesting**
+Ik heb CSS nesting nog niet toegepast aan mijn eigen code 
 * **Gebruik een fallback font wanneer je @fontface gebruikt**
 
 
