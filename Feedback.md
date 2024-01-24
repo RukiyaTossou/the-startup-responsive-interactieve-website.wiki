@@ -49,5 +49,6 @@ https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issu
 * **Maak gebruik van CSS nesting**
 Ik heb CSS nesting nog niet toegepast aan mijn eigen code 
 * **Gebruik een fallback font wanneer je @fontface gebruikt**
+Deze moet ik nog verwerken in mijn code 
 
 
