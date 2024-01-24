@@ -1,4 +1,4 @@
-# issues(gegeven) 
+# issues(gegeven) 19-1-24 
 Tessa: 
 
 https://github.com/Tindyy/opdracht-component-detail-pagina/issues/6#issue-2090282545
@@ -26,19 +26,20 @@ https://github.com/Einanas/the-startup-S6/issues/9#issue-2090340815
 Bij inez heb ik een issue geschreven over de benaming van haar alt's 
 ***
 
-# issues (gekregen)
+# issues (gekregen) 19-1-2024
 
 Ik heb de volgende issues, gekregen: 
 * **Je zou font-family ook toe kunnen voegen aan custom properties.** <br>
 Ik heb deze issue opgelost door een custom propertie te maken van mijn font style. 
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/2#issuecomment-1903639097
 
-* **li kan geen child zijn van nav**
+* **li kan geen child zijn van nav**<br>
 Deze issue was heel erg makkelijk op op te lossen. Ik denk dat ik te snel de nav-bar wilde maken dat ik de ul vergeten ben. Ik zal de volgende keer mijn breakdown schets gebruike zodat ik zeker ben dat ik niks oversla.  
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/4#issuecomment-1903656259
-* List items staat niet binnen het goede element
-* Let op spaties tussen attributen
-* Maak gebruik van CSS nesting 
-* Gebruik een fallback font wanneer je @fontface gebruikt
+
+* **List items staat niet binnen het goede element**
+* **Let op spaties tussen attributen**
+* **Maak gebruik van CSS nesting**
+* **Gebruik een fallback font wanneer je @fontface gebruikt**
 
 
