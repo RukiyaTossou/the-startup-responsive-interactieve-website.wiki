@@ -1,4 +1,8 @@
-# issues(gegeven) 19-1-24 
+# issues(gegeven)
+## 17-1-24
+Inez: 
+https://github.com/Einanas/the-startup-S6/issues/8#issue-2086009157
+##  19-1-24 
 Tessa: 
 
 * Tessa had niet veel html code dus ik heb de website zelf bekeken. De issue die ik heb gegeven gaat meer over hoe en wat ze kan aanpassen voor de gebruiker. <br>
