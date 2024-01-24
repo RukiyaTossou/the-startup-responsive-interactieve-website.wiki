@@ -34,10 +34,11 @@ Ik heb deze issue opgelost door een custom propertie te maken van mijn font styl
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/2#issuecomment-1903639097
 
 * **li kan geen child zijn van nav**<br>
-Deze issue was heel erg makkelijk op op te lossen. Ik denk dat ik te snel de nav-bar wilde maken dat ik de ul vergeten ben. Ik zal de volgende keer mijn breakdown schets gebruike zodat ik zeker ben dat ik niks oversla.  
+Deze issue was heel erg makkelijk op op te lossen. Ik denk dat ik te snel de nav-bar wilde maken dat ik de `ul` vergeten ben. Ik zal de volgende keer mijn breakdown schets gebruiken zodat ik zeker ben dat ik geen elementen oversla.  
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/4#issuecomment-1903656259
 
 * **List items staat niet binnen het goede element**
+Deze issue gaat ook over de nav-bar. De issue gaat over het zelfde probleem, de list items moeten in een `ul`. Ik heb de issue snel geclosed omdat ik het al aan mijn code heb aangepast. 
 * **Let op spaties tussen attributen**
 * **Maak gebruik van CSS nesting**
 * **Gebruik een fallback font wanneer je @fontface gebruikt**
