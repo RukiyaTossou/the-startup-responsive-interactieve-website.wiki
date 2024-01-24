@@ -29,8 +29,10 @@ Bij inez heb ik een issue geschreven over de benaming van haar alt's
 # issues (gekregen)
 
 Ik heb de volgende issues, gekregen: 
-* Je zou font-family ook toe kunnen voegen aan custom properties. 
+* Je zou font-family ook toe kunnen voegen aan custom properties.
+Ik heb deze issue opgelost door een custom propertie te maken van mijn font style. 
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/2#issuecomment-1903639097
+
 * li kan geen child zijn van nav 
 * List items staat niet binnen het goede element
 * Let op spaties tussen attributen
