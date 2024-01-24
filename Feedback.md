@@ -1,13 +1,13 @@
 # issues(gegeven) 19-1-24 
 Tessa: 
 
-* Tessa had niet veel html code dus ik heb de website zelf bekeken. De issue die ik heb gegeven gaat meer over hoe en wat ze kan aanpassen voor de gebruiker.
+* Tessa had niet veel html code dus ik heb de website zelf bekeken. De issue die ik heb gegeven gaat meer over hoe en wat ze kan aanpassen voor de gebruiker. <br>
 https://github.com/Tindyy/opdracht-component-detail-pagina/issues/6#issue-2090282545  
 
 ***
 
 Ellenoor:
-* Bij Ellenoor heb ik haar code in de W3C Validator gezet daaruit waren een paar errors. Ik heb er 1 gekozen en daarvan een issue gemaakt. 
+* Bij Ellenoor heb ik haar code in de W3C Validator gezet daaruit waren een paar errors. Ik heb er 1 gekozen en daarvan een issue gemaakt. <br>
 https://github.com/EBok1/the-startup-responsive-interactieve-website/issues/8#issue-2090157966
 
 
@@ -22,7 +22,7 @@ Latoya:
 ***
 
 Inez:
-https://github.com/Einanas/the-startup-S6/issues/9#issue-2090340815
+https://github.com/Einanas/the-startup-S6/issues/9#issue-2090340815 <br>
 Bij inez heb ik een issue geschreven over de benaming van haar alt's 
 ***
 
