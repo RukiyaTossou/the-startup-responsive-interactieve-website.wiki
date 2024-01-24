@@ -19,3 +19,4 @@ Scherm 2: Doordat de gebruiker op de knop heeft gedrukt komen alle filters tevoo
 
 Scherm 3: Nu de filter is gekozen veranderen de afbeeldingen op het scherm. 
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/9ea78aa4-5fdf-4512-97a0-391551e2c98d)
+## perfecte wiki
