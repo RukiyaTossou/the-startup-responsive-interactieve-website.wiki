@@ -40,6 +40,8 @@ https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issu
 * **List items staat niet binnen het goede element**
 Deze issue gaat ook over de nav-bar. De issue gaat over het zelfde probleem, de list items moeten in een `ul`. Ik heb de issue snel geclosed omdat ik het al aan mijn code heb aangepast. 
 * **Let op spaties tussen attributen**
+
+https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/6#issuecomment-1903647451
 * **Maak gebruik van CSS nesting**
 * **Gebruik een fallback font wanneer je @fontface gebruikt**
 
