@@ -20,3 +20,9 @@ Scherm 2: Doordat de gebruiker op de knop heeft gedrukt komen alle filters tevoo
 Scherm 3: Nu de filter is gekozen veranderen de afbeeldingen op het scherm. 
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/9ea78aa4-5fdf-4512-97a0-391551e2c98d)
 ## perfecte wiki
+Dit is mijn perfecte wiki:
+De pagina's van deze wiki bestaan uit alle stappen van de DLC.
+Om in een iteratieve wijze te werken kan je bij Bouwen en Analyseren een datum zetten van de week waarin je hebt gebouwd. Dit kan je voor elke week doen. Voor de feedback kan je beter per dag je feedback documenteren. Dus als je op een bepaalde dag issues krijgt, documenteerje die en zet je de datum er bij. Voor het Testen kan je of per week documenteren wat je hebt getest, maar per test documenteren lijkt mij ook een goede optie.  
+
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/87bb1c21-1652-49af-9660-a6e36c6d06ff)
+
