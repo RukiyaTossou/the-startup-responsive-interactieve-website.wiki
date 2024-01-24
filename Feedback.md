@@ -1,4 +1,4 @@
-# issues 
+# issues(gegeven) 
 Tessa: 
 
 https://github.com/Tindyy/opdracht-component-detail-pagina/issues/6#issue-2090282545
@@ -26,3 +26,4 @@ https://github.com/Einanas/the-startup-S6/issues/9#issue-2090340815
 Bij inez heb ik een issue geschreven over de benaming van haar alt's 
 ***
 
+# issues (gekregen)
