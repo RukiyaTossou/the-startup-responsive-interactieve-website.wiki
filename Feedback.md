@@ -30,8 +30,8 @@ https://github.com/Einanas/the-startup-S6/issues/9#issue-2090340815 <br>
 Bij inez heb ik een issue geschreven over de benaming van haar alt's 
 ***
 
-# issues (gekregen) 19-1-2024
-
+# issues (gekregen) 
+## 19-1-2024
 Ik heb de volgende issues, gekregen: 
 * **Je zou font-family ook toe kunnen voegen aan custom properties.** <br>
 Ik heb deze issue opgelost door een custom propertie te maken van mijn font style. 
