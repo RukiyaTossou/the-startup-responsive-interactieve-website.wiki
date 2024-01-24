@@ -37,7 +37,7 @@ Ik heb de volgende issues, gekregen:
 Ik heb deze issue opgelost door een custom propertie te maken van mijn font style. 
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/2#issuecomment-1903639097
 
-* **li kan geen child zijn van nav**<br>
+* **li kan geen child zijn van nav** <br>
 Deze issue was heel erg makkelijk op op te lossen. Ik denk dat ik te snel de nav-bar wilde maken dat ik de `ul` vergeten ben. Ik zal de volgende keer mijn breakdown schets beter gebruiken tijdens het schrijven van mijn html code, zodat ik zeker ben dat ik geen elementen oversla. <br> 
 https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/issues/4#issuecomment-1903656259
 
