@@ -13,4 +13,4 @@ De stand up is goed gegaan, door deze stand up weet je van elkaar hoe ver je ben
 Inez, Is wel bezig met mobile first.
 Anne, is klaar met haar site responsive maken. Voor nu wilt ze vooral kleine bugs en issues oplossen. 
 
-#Development-lifecyle
+# Development-lifecyle
