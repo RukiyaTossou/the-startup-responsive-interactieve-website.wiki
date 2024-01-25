@@ -73,7 +73,7 @@ De regel die bij elke functie anders is:
 ```
 if (imgItem.hasAttribute('data-filters') && imgItem.getAttribute('data-filters') !== 'short-hair') {
 ```
-
+In plaats van 'short-hair' geef ik een andere naam (een andere class)
 
 
 ## responsive 
