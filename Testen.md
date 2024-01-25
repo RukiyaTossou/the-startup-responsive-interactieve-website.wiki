@@ -15,7 +15,7 @@ Alle filters worden weergegeven.
 **Scenario**<br>
 Je bent een begruiker die op de mobiele versie Q42 website . Je gaat naar de pagina met de medewerkers en ziet alle foto's. Op de mobiele versie zijn de fiters verborgen. Als gebruiker wil je graag de foto's filteren. Dit kan door op de "filters" knop te drukken, nu alle filters zijn weergegeven kan je gaan filteren!
 ***
-**Feedback**
+**Feedback** <br>
 Ik heb een gebruikers test gedaan voor de interacties van mijn website(mobile-version). Dit is mijn feedback:
 
 Scenario 1
