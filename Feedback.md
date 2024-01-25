@@ -52,4 +52,29 @@ Ik heb CSS nesting nog niet toegepast aan mijn eigen code
 Deze moet ik nog verwerken in mijn code 
 
 # Sprint review 
-## 25-1-2024
+## Feedback 
+
+Omdat je ziek bent geweest ben je helaas niet zo ver gekomen als je zou willen. Toch heb je de
+filters functioneel gekregen! De spacing en layout met CSS is nog zichtbaar een uitdaging, maar
+met iets meer tijd en aandacht denk ik dat je er iets moois van kan maken.
+
+### Design / Functioneel
+- De header heb je niet mooi gestyled kunnen krijgen. Maar de HTML structuur is precies
+zoals ik het wil zien! Props naar je dat je niet zomaar de header hebt gekopieerd, maar
+goed hebt gekeken naar mogelijke verbeteringen!
+- Door gebrek aan tijd oogt de pagina ongestyled en leeg.
+- De filter knoppen zijn accessible, maar de hover animatie helaas niet.
+- De filter knoppen passen niet echt bij onze huisstijl en zijn in andere kleuren groen als je
+er overheen hovered.
+- Blijf goed opletten bij de edge-cases in je app, zoals de empty-state bij de filters.
+- Er zit een kleine bug in de hover animatie als je snel heen en weer gaat over de
+afbeelding.
+
+### Code
+- Je HTML structuur kan nog iets beter. Kijk eens goed op MDN naar welke elementen er
+zijn en wat de semantische waarden ervan zijn. De <article> in je <li> had bijvoorbeeld
+niet gehoeven. En een <section> met alles erin klopt ook niet helemaal.
+- De Javascript code ziet er heel netjes en leesbaar uit! Let wel op je variabele
+name-casing, houd dit constant.
+- Je gebruikt gevorderde principes, zoals Array.from() en maakt gebruik van data
+attributes in plaats van class selectors.
