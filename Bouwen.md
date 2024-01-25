@@ -10,6 +10,26 @@ Ik heb nog geen hamburger menu toegevoegd, dat wil nog doen samen met de andere 
 ## mobile first met hamburger menu
 Ik heb een hamburger menu toegevoegd aan mijn mobile first samen met de andere interacties zoals een filter systeem. 
 
+Voor de mobile first heb ik mediaquery's toegepast. 
+Ook heb ik gelet op de afbeeldingen, het was voor mijn website belangrijk dat de afbeeldingen op een goede positie. 
+
+***
+
+Voor mijn website belangrijk dat de afbeeldingen op een goede positie op het scherm staan en duidelijk te zien zijn. op het scherm staan en duidelijk te zien zijn.
+
+
+```
+.ul-images-people li{
+   width: 7.4rem;
+   flex-wrap: wrap;
+   width: calc(50% - 0.3rem);
+}
+```
+Met `flex-wrap: wrap;` wordt ervoor gezorgd dat de items in de lijst naast elkaar worden weergegeven en automatisch naar de volgende regel gaan als er niet genoeg ruimte is. Dit is handig op kleinere schermen, waar de ruimte beperkter is.
+
+
+***
+
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/b06a3b7f-7053-44ff-a883-d23417a365db)
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/923bf55c-26ef-44d6-9475-03b9680f47f9)
 
@@ -28,6 +48,8 @@ function showAllFiltersImg(){
 }
 
 ```
+
+***
 
 Ik heb voor elke knop een functie gemaakt. De functies lijken allemaal op elkaar met een paar kleine aanpassingen waardoor elke functie uniek is.  
 ```
