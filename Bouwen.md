@@ -13,6 +13,8 @@ Ik heb een hamburger menu toegevoegd aan mijn mobile first samen met de andere i
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/b06a3b7f-7053-44ff-a883-d23417a365db)
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/923bf55c-26ef-44d6-9475-03b9680f47f9)
 
+## interacties
+
 De filter interacties heb ik met javaScript gemaakt. Hier onder heb ik een stukje code met een functie van de filter knop die alle filters laat zien. 
 voor de filter button:
 
