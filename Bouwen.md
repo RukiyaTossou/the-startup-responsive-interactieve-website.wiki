@@ -51,7 +51,9 @@ function showAllFiltersImg(){
 
 ***
 
-Ik heb voor elke knop een functie gemaakt. De functies lijken allemaal op elkaar met een paar kleine aanpassingen waardoor elke functie uniek is.  
+Ik heb voor elke knop een functie gemaakt. De functies allemaal een beetje hetzelfde, alleen heb ik een paar kleine aanpassingen gemakt waardoor elke functie uniek is.  
+
+De volledige functie:
 ```
 function showOnlyShortHairImg(){
     // Loop through each element with class 'img-li'
@@ -67,6 +69,12 @@ function showOnlyShortHairImg(){
     });
 }
 ```
+De regel die bij elke functie anders is:
+```
+if (imgItem.hasAttribute('data-filters') && imgItem.getAttribute('data-filters') !== 'short-hair') {
+```
+
+
 
 ## responsive 
 
