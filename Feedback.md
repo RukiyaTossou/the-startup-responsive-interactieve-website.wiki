@@ -54,9 +54,9 @@ Deze moet ik nog verwerken in mijn code
 # Sprint review 
 ## Feedback 
 
-Omdat je ziek bent geweest ben je helaas niet zo ver gekomen als je zou willen. Toch heb je de
+""Omdat je ziek bent geweest ben je helaas niet zo ver gekomen als je zou willen. Toch heb je de
 filters functioneel gekregen! De spacing en layout met CSS is nog zichtbaar een uitdaging, maar
-met iets meer tijd en aandacht denk ik dat je er iets moois van kan maken.
+met iets meer tijd en aandacht denk ik dat je er iets moois van kan maken."
 
 ### Design / Functioneel
 - De header heb je niet mooi gestyled kunnen krijgen. Maar de HTML structuur is precies
