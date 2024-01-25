@@ -53,10 +53,12 @@ Deze moet ik nog verwerken in mijn code
 
 # Sprint review 
 ## Feedback 
-
+De opdracht gever zei dit over mijn werk:
 ""Omdat je ziek bent geweest ben je helaas niet zo ver gekomen als je zou willen. Toch heb je de
 filters functioneel gekregen! De spacing en layout met CSS is nog zichtbaar een uitdaging, maar
 met iets meer tijd en aandacht denk ik dat je er iets moois van kan maken."
+
+Ik heb nog een aantal punten gekregen waar ik aan kan werken en wat er goed ging.
 
 ### Design / Functioneel
 - De header heb je niet mooi gestyled kunnen krijgen. Maar de HTML structuur is precies
