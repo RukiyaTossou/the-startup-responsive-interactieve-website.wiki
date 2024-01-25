@@ -2,9 +2,15 @@
 Met het bouwen ben ik begonnen met mobile first. Het is belangrijk dat we beginnen met mobile first, voor de gebruiker moet de mobile versie gebruiksgemakkelijk zijn. Je wilt vanuit de mobile versie naar een tablet en uiteindelijk een desktop versie.  Als je op deze wijze werkt maak je gemakkelijk een website die responsive is. 
   
 Ik ben begonnen met de basis code, alle informatie moet er in staan. Mijn eerste doel is om alles op 1 kolom te zetten, dit is bedoeld voor de hele kleine telefoons. Voor de wat grotere heb ik 2 kolommen gebruikt. 
+Ik heb nog geen hamburger menu toegevoegd, dat wil nog doen samen met de andere interacties. 
 
 
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/eaf28c66-3f6f-4220-8d38-b5ef32948b33)
+
+## mobile first met hamburger menu
+Ik heb een hamburger menu toegevoegd aan mijn mobile first samen met de andere interacties.
+
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/b06a3b7f-7053-44ff-a883-d23417a365db)
 
 
 ## responsive 
