@@ -4,7 +4,7 @@
 Laat de disney verzie zien van de afbeelding
 
 **Scenario**
-Je bent op de Q42 website je kijkt naar de foto's van de medewerkers. Je wilt graag de leuke disney versie's zien.
+Je bent op de Q42 website je kijkt naar de foto's van de medewerkers. Je wilt graag de leuke disney versie's zien. Om dit te kunen doen druk je op de afbeelding. Je wilt nu een disney versie zien van een andere foto, dit kan door op een andere afbeelding te drukken
 
 ***
 **Taak**
