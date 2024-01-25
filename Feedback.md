@@ -51,4 +51,5 @@ Ik heb CSS nesting nog niet toegepast aan mijn eigen code
 * **Gebruik een fallback font wanneer je @fontface gebruikt**
 Deze moet ik nog verwerken in mijn code 
 
-
+# Sprint review 
+## 25-1-2024
