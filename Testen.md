@@ -1,7 +1,6 @@
 
 # micro interactie testen
 **Taak**
-
 Laat de disney verzie zien van de afbeelding
 
 **Scenario** <br>
