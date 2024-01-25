@@ -11,6 +11,8 @@ Ik heb nog geen hamburger menu toegevoegd, dat wil nog doen samen met de andere 
 Ik heb een hamburger menu toegevoegd aan mijn mobile first samen met de andere interacties.
 
 ![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/b06a3b7f-7053-44ff-a883-d23417a365db)
+![image](https://github.com/RukiyaTossou/the-startup-responsive-interactieve-website/assets/114156045/923bf55c-26ef-44d6-9475-03b9680f47f9)
+
 
 
 ## responsive 
