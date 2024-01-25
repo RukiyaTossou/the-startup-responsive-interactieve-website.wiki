@@ -1,6 +1,7 @@
 
 # micro interactie testen
 **Taak**
+
 Laat de disney verzie zien van de afbeelding
 
 **Scenario** <br>
@@ -8,6 +9,7 @@ Je bent op de Q42 website en je kijkt naar de foto's van de medewerkers. Je wilt
 
 ***
 **Taak**
+
 Alle filters worden weergegeven.
 
 **Scenario**<br>
